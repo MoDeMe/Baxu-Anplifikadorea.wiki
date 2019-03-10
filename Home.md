@@ -1,55 +1,55 @@
-!
+
 # Baxu Anplifikadorea
 
 
-## AURKIBIDEA
+## AURKIBIDEA ##
 
-### 1. SARRERA
-### 2. HELBURUA
-### 3. MUNTAI PROZEDURA
+## 1. SARRERA ##
+## 2. HELBURU ##
+## 3. MUNTAI PROZEDURA ##
 ### 3.1 Anplifikagailua
 ### 3.1.1 anplifikagailuaren plaka
 ### 3.1.2 xafla eta egurraren eraikuntza
 ### 3.2 PedalShield
-### 4.FUNTZIONAMENDU MEMORIA
+## 4.FUNTZIONAMENDU MEMORIA ##
 ### 4.1 Anplifikagailua
 ### 4.2 PedalShield
-### 5. MARTXAN JARTZEA ETA DOITZEA
+## 5. MARTXAN JARTZEA ETA DOITZEA ##
 ### 5.1 Anplifikagailua
 ### 5.1.1 balbulen konprobaketa
 ### 5.1.2 zirkuituaren konprobaketa piztuta
 ### 5.2 PedalShield
-### 6. MATXURAK
+## 6. MATXURAK ##
 ### 6.1 Anplifikagailuan
 ### 6.1.1 egurrarekin eta xaflarekin lanean
 ### 6.1.2 interneteko eskemarekin
 ### 6.1.3 zirkuituarekin lanean 
 ### 6.2 PedalShield
-### 7. AURREKONTUA
-### 8. KONKLUSIOAK/ONDORIOAK
-### 9. ERREFERENTZIAK 
+## 7. AURREKONTUA ##
+## 8. KONKLUSIOAK/ONDORIOAK ##
+## 9. ERREFERENTZIAK  ##
 
 # 1. SARRERA
 
- Gu MoDeMe taldea gara, eta Jon Morillo, Jon De La Fuente eta Yerai Merchan osatzen dugu, eta erronka honen helburua Baxu Amplifikadore bat burutzean datza. Honek ezaugarri batzuk izan behar zituen egiteko, eta hoietako batzuk balbulaz osatuta egotea, kanpoko karkasa egurrezkoa izan behar zela baita ere.
+Gu MoDeMe taldea gara, eta Jon Morillo, Jon De La Fuente eta Yerai Merchan osatzen dugu, eta erronka honen helburua Baxu Amplifikadore bat burutzean datza. Honek ezaugarri batzuk izan behar zituen egiteko, eta hoietako batzuk balbulaz osatuta egotea, kanpoko karkasa egurrezkoa izan behar zela baita ere.
 Baxu anplifikadoreaz gain, baxurako PedalShield bat ere egin dugu. Pedal hau sakatzean baxuari, programatu diozun efektua egingo du. Efektu mota asko izan daitezke, delay, distortion, echo eta tremolo adibidez.
 
 # 2. HELBURUA
 
- Amplifikadore honen helburu nagusia, baxuak amplifikatzean datza, nahiz eta gaur egun egindako bat izan. Gero beste helburu batzuk baditu, hauetako bat “vintage” edo zaharra balitz bezala jartzea eta hau balbulekin eta egurrarekin egingo dugu. Baina nahiz eta helburu batzuk izan adibidez balbulak zirkuituaren arabera doazte, batzuk handiak eta beste batzuk txikiagoak, eta txikiak sensibilitate asko dute eta horregatik ezin dute joan transformadore handiaren ondoan, eta horregatik jarri ditugu balbulak alde batean eta beste izkinean transformadore handia jarri dugu.
+Amplifikadore honen helburu nagusia, baxuak amplifikatzean datza, nahiz eta gaur egun egindako bat izan. Gero beste helburu batzuk baditu, hauetako bat “vintage” edo zaharra balitz bezala jartzea eta hau balbulekin eta egurrarekin egingo dugu. Baina nahiz eta helburu batzuk izan adibidez balbulak zirkuituaren arabera doazte, batzuk handiak eta beste batzuk txikiagoak, eta txikiak sensibilitate asko dute eta horregatik ezin dute joan transformadore handiaren ondoan, eta horregatik jarri ditugu balbulak alde batean eta beste izkinean transformadore handia jarri dugu.
 Baita ere baxuari efektuak sortzen dizkion PedalShield bat.
 
-# 3. MONTAIAREN PROZEDURA
+# 3. MONTAIAREN PROZEDURA #
 
- Hemen gure amplifikagailuaren eta PedalShieldaren muntaia azalduko dugu.
+Hemen gure amplifikagailuaren eta PedalShieldaren muntaia azalduko dugu.
 
-## 3.1 Anplifikagailua
+## 3.1 Anplifikagailua ##
 
- Anplifikagailuaren zatian, bi muntai egin ditugu; bat, plakaren eraikuntza eta bi, xaflaren eta egurraren erainkuntza.
+Anplifikagailuaren zatian, bi muntai egin ditugu; bat, plakaren eraikuntza eta bi, xaflaren eta egurraren erainkuntza.
 
-## 3.1.1 Anplifikagailuaren plaka
+## 3.1.1 Anplifikagailuaren plaka ##
 
- Lehenik eta behin “Fender Bassman 5F6 (Tweed)” eskema erreferentziaz artu dugu gure plaka egiteko, bahina aldaketa batzuk egin ditugu.
+Lehenik eta behin “Fender Bassman 5F6 (Tweed)” eskema erreferentziaz artu dugu gure plaka egiteko, bahina aldaketa batzuk egin ditugu.
 Lehenengo aldaketa sarrera batekin egitea izan da, horretarako Bright kanal kendu dugu eta horrekin hortikan 12AY7 balbuletara joaten diren konexioak, eta bere ordez 180k-ko erresistentzia bat jarri dugu tentsio erorketa berdina izateko, eta gainera Normal kanalean sarrera batekin jarri dugu eta switch batekin aukeratzeko inpedantzia altua edo baxua.
 
 Beste aldaketa bat, bozgorailuen konexioa izan da, eredutzat hartu dugun eskeman seriean konektatuta daude eta irteera 4 Ω-koa izan behar da. Guk ditugun 4 bozgoragailuak 4 Ω-ekoak direnez, 2 bozgoragailu seriean jarriko ditugu, eta beste biak baita ere, baina paraleloki beste bozgoragailuekin (4+4=8Ω, 8/2=4Ω).
@@ -233,223 +233,7 @@ Azkenik switch-a matxuratuta zegoen eta ez zuen bere lana ondo egiten, switch-a 
 Amplifikagailu honek aurrekontu handiegia dauka eta material asko sartzen da, horregatik oso garrantsitzua da aurrekontu bat egitea material bakoitza zenbateko balio daukan jakiteko.
 
 
-PRODUKTUA
-ERREFERENTZIA
-UNITATEAK
-TOTALA
-Output transf. 2x 6L6GC/5881 for 2,4 and 8 Ohm
-018343
-1
-112,50€ 
-Choke 4H, 105 Ohm, for Fender®, Boogie® etc.Mains Transf. for Fender Tweed 
-125C1A
-1
-24€ 
-Bassman, Pro Amp, Bandmaster,Twin 5E8, Super 5F4 
-8087
-1
-124,5€ 
-Jensen P10R 10'' 25W 4 Ohm<ZJ0504
-LJEP10R-4
-4
-299,80€ 
-EH 12AY7 / 6072A Electro Harmonix /Russia 
-NN007
-1
-16,40€ 
-EH 12AX7EH / ECC83 Elektro Harmon/ Russia
-NN095
-2
-29€ 
-6L6GC-STR
-NN211
-4
-60,80€ 
-GZ34/5AR4-CZ TAD PREMIUM SELECTED
-RT521
-1
-26,50€ 
-Octal 8-PIN socket, Ceramic, PC moun
-S8CPC
-3
-5,85€ 
-9-PIN / Noval socket, Ceramic, white
-S9PC
-3
-2,85€ 
-0,100uF 600V TAD/Sprague Orange D
-V-100600
-4
-12,20€ 
-22uF @ 500V 16x32mm axial capacit 105°C
-V-22500
-4
-11€ 
-0,022uF 600V TAD/Sprague Orange Drop
-V-22600
-5
-10,25€ 
-250uF @ 25V 16x27mm BIPOLAR axi capacitor, 105°
-V-25025BP
-1
-2,40€ 
-0,047uF 600V TAD/Sprague Orange D
-V-47600
-1
-2,50€ 
-8uF @ 475V 13x25mm electrolytic capacitor, axial, 105°C
-V-8475
-3
-5,40€ 
-100pF 500V Silver Mica Cap
-V-M100
 
-
-1
-0,95€ 
-250pF 500V Silver Mica Cap
-V-M250
-1
-1,25€ 
-50pF 500V Silver Mica Cap
-V-M50
-1
-0,90€ 
-A1M LOG ALPHA Pot
-Z-A1M
-
-
-3
-8,25€ 
-
-
-
-
-
-
-
-B250k LIN ALPHA Pots
-Z-B250K
-
-
-1
-2,75€
-B25k LIN ALPHA Pots
-Z-B25K
-
-
-1
-2,75€ 
-B5k LIN ALPHA Pots
-Z-B5K
-
-
-1
-2,75€ 
-Resistor, 470 Ohm, 1 
-Z-RCC470/1W
-
-
-2
-1,90€ 
-NN211 matching in PAIRS, price per PAI
-NN211|MA-STD-MP
-
-
-2
-14,40€ 
-UPS Standard
-FR-3
-1
-26€ 
-Marshall handle, black for Cabinets
-
-
-MRV7-METAL
-2
-33,80€
-Black leatherette handle incl. T-nuts and screws
-
-
-FGLHD-B
-1
-15,80€
-Marshall Grey Basket Weave fretcloth / grill cloth, width x height = 100x90cm*
-
-
-MGCBW-100
-1
-24,80€
-Octal socket, Ceramic, solder lugs, one-piece with fixed mounting plate
-
-
-S8C-1
-5
-9,75€
-Noval socket, Ceramic, with skirt and shield
-
-
-S9CS
-3
-4,80€
-Carbon Comp. Resistor 82k Ohm, 1/2 Watt, 10pc pack
-
-
-Z-RCC82KX10
-1
-3,90€
-FedEx Economy
-
-
-FR-FDX-1
-1
-17,50€
-EH 12AX7EH / ECC83 Elektro Harmonix / Russia
-
-
-NN095
-2
-29€
-
-
-8uF @ 475V 13x25mm electrolytic capacitor, axial, 105°C
-
-
-V-8475
-2
-3,60€
-
-
-0,047uF 600V TAD/Sprague Orange Drop
-
-
-V-47600
-1
-2,50€
-
-
-Marshall/Boogie Style Rubber Amp Feet ,with inserted metal disk
-
-
-MHFL
-4
-5€
-
-
-FedEx International Priority
-
-
-FR-FDX-P-1
-1
-29,50€
-
-
-
-
-
-
-GUZTIRA
-987,80€
 
 
 Gero, egurrak Maderas Portu eskatu genituen eta faktura 53, 60€ koa izan da.
