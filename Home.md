@@ -80,37 +80,35 @@ zutela ikusi behar genuen, gero gaizki ez jartzeko, eta orrian bezala, egurrei z
 Behin hau eginda, bozgorailuak dihoazten xafla hartu genuen, eta lehenengo guk egingo genituen lau zuloak, baina Don Boscoko irakasle bat, Demetrio izenekoa esan zigun berak zeukala materiala egiteko eta egin zigun, baina bozgorailuak sartzerakoan ez ziren sartzen, eta kalatzeko serrarekin handiagoak egin genituen zuloak eta gero lixatu genituen.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.jpg">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia5.jpg">
 </p>
-(https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia5.jpg)
+
 
 Azkenean lixatzen eta mozten egon eta gero eta denbora guztian neurtzen egon eta gero handiegia ez egiteko, hau izan zen emaitza.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.jpg">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia6.jpg">
 </p>
-(https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia6.jpg)
+
 
 Behin hau bukatuta marko bat sortu dugu, lau egur zatirekin gero bozgorailuak estaltzeko eta horrela dotoreago geratzeko, eta gero Tolex jarri diogu, amplifikagailuentzat tela bat da. Eta grapekin jarri dugu.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.jpg">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia7.jpg">
 </p>
-(https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia7.jpg)
 
 Lehenengo orrialdea atzeko partetik xaflaren neurriak ditu, eta hau egin dugu transformadoreen eta balbulen neurketak begiratuz.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.jpg">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia8.jpg">
 </p>
-(https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia8.jpg)
 
 Behin hau eginda, kontuan izan behar genuen xaflaren beheko partean plaka konponenteekin, kableak eta transformadore handiaren zati bat beheko aldetik badihoala, eta neurtzen hasi ginen eta erabaki genuen 5 cm-ko altuera jartzea, eta horrela geratu zaigu.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.jpg">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia9.jpg">
 </p>
-(https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia9.jpg)
+
 
 Baina xafla tolestu baino lehen zuloak egin genituen, eta zuloak egiteko arkatz batekin markatu genituen, eta gero broka batekin zuloak egin begiratuz  ea zebateko zabalera zeukaten, hau oso garrantzitsua da, guri bi alditan broka atera zaigu biraka zegoenean  eta hau izan da zabalera oso handia zeukalako eta mahai taladroak zeukan heltzeko pintzak ez zuen jasaten zabalera handiegia eta orduan txikiago bat hartu izan behar genuen eta borobilak egiten hasi ginen guk nahi genuen diametroa emateko.
 
@@ -120,39 +118,39 @@ Behin dena jarrita eta montatuta, horrela geratu da aurreko partea.
 Izenak ere jarri ditugu “Dimo” tresnarekin, horrela ordenatuagoa geratzen da. 
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.jpg">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia10.jpg">
 </p>
-(https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia10.jpg)
+
 
 Gero baita ere, goiko aldean balbulentzat dena jarri eta gero horrela geratu zaigu. Balbulak kaputxoiak eraman behar dute bai edo bai, kaputxoi hori konexioak dituelako beheko aldetikan. Eta txikientzako goiko aldetikan beste kaputxoi bat jarriko diogu transformadoretikan guztiz babestuta egoteko.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.jpg">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia11.jpg">
 </p>
-(https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia11.jpg)
+
 
 Balbulen, zirkuituaren eta trasformadorearen xafla jarri baino lehen horrela geratu da.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.jpg">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia12.jpg">
 </p>
-(https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia12.jpg)
+
 
 ## 3.1 PedalShield
 
 Eman beharreko lehen urratsa proteusen eskema egitea da. Eskema ElectroSmash-etik atarata dago. Lau zatitan dago banatuta eskema: sarreratik baxuaren seinalea sartzen da; irteeratik baxuaren seinalea ateratzen da, baina efekturen batekin ala efekturik gabe atera daiteke; elikatze iturria MAX1044 erabiltzen duena eta erabiltzaileen interfazea.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.jpg">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Proteus%20pedal.JPG">
 </p>
-(https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Proteus%20pedal.JPG)
+
 
 Hurrengo urratsa, behin proteusa eginda daukazula, PCB-arekin hasiko zara. Arduino Due-aren PCB-a deskargatu dezakezu internetetik, eta arduinora konektatzen diren konektoreak erabili. Switch batzuentzat eta jackentzat aztarnak sortu behar dira bere neurriekin, kalibrea erabiliz. Neurriak hazbetetan hartuko dira. PCB-a errazago egiteko egindako pedal bat hartu eta konponenteak PCB-an bere tokian joan ipintzen. 
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.jpg">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/PCB%20Pedal.JPG">
 </p>
-(https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/PCB%20Pedal.JPG)
+
 
 PCB-a bukatuta dagoenean eta inprimatzeko prestatuko duzu, proteusen “Generate Gerber” emanez. CircuitCam-en Bottom Copper, Top Copper, Mechanical eta Dril TOP-BOT pasako da. Dena prestatuta dagoenean isolatuko da pista, soldaketa errazago egiteko eta zirkuitu laburrak saihesteko.
 
@@ -160,9 +158,9 @@ Behin PCB plaka egina daukazula, konponente txikiak soldatzen hasiko zara, zentr
 Bukatzeko PCB-a arduinora konektatuko duzu eta erabiltzeko prest egongo da.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.jpg">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Soldaketa.JPG">
 </p>
-(https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Soldaketa.JPG)
+
 
 # 4. FUNTZINAMENDU MEMORIA
 
