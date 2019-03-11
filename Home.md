@@ -149,6 +149,7 @@ PCB-a bukatuta dagoenean eta inprimatzeko prestatuko duzu, proteusen “Generate
 Behin PCB plaka egina daukazula, konponente txikiak soldatzen hasiko zara, zentrutik kanpoalderuntz joanez. Eta bukatzeko switch eta jack-ak soldatuko dira.
 Bukatzeko PCB-a arduinora konektatuko duzu eta erabiltzeko prest egongo da.
 
+![Irudia15](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Soldaketa.JPG)
 
 # 4. FUNTZINAMENDU MEMORIA
 
