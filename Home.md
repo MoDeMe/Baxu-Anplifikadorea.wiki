@@ -3,7 +3,7 @@
 </p>
 
 
-# Baxu Anplifikadorea
+# Baxu Anplifikadorea eta Pedalshield
 
 <p align="center">
   <img width="300" height="350" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Sin%20t%C3%ADtulo.png">
