@@ -52,7 +52,9 @@ Azkeneko pausua irteera konektatzea da, baina paralelo erresistentzia bat 4Ω-k
 
  Lehenik eta behin egurraren eraikuntza egin dugu, baina hori egiteko funtsezkoa da krokis edo eskema antzeko bat egitea ondo egongo legoke beti, eta hori egin dugu guk, dena zentimetro zehatzetan.
 
-![Irudia1](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/irudia1.jpg)
+<p align="center">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/irudia1.jpg">
+</p>
 
  Goikoa, hau da, angeluzuzen itxurakoa, egurren neurriak eta nola joango litzateke suposatu genuen. Baina hau egiteko kontuan izan genuen egurraren zabalera 1,8cm-koa dela , orduan behin datu horiek jakinda, krokisa egiten hasi ginen.
 
@@ -60,7 +62,9 @@ Kontuan izan genuen baita ere 6 balbulak eta transformadoreak, lehenengo hasi gi
 
 Gero goiko partea bukatu dugu, xafla dihoan lekua, baita ere neurriekin, eta gero marko bat jarri diogu metakrilatoz osatuta, honen funtzioa da balbulak ikustea baina inork ez ikutzea.
 
-![Irudia2](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia2.jpg)
+<p align="center">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia2.jpg">
+</p>
 
 ![Irudia3](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia3.jpg)
 
