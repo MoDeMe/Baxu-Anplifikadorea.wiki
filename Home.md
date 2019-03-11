@@ -142,7 +142,7 @@ Eman beharreko lehen urratsa proteusen eskema egitea da. Eskema ElectroSmash-eti
 
 Hurrengo urratsa, behin proteusa eginda daukazula, PCB-arekin hasiko zara. Arduino Due-aren PCB-a deskargatu dezakezu internetetik, eta arduinora konektatzen diren konektoreak erabili. Switch batzuentzat eta jackentzat aztarnak sortu behar dira bere neurriekin, kalibrea erabiliz. Neurriak hazbetetan hartuko dira. PCB-a errazago egiteko egindako pedal bat hartu eta konponenteak PCB-an bere tokian joan ipintzen. 
 
-(FOTO)
+![Irudia14]()
 
 PCB-a bukatuta dagoenean eta inprimatzeko prestatuko duzu, proteusen “Generate Gerber” emanez. CircuitCam-en Bottom Copper, Top Copper, Mechanical eta Dril TOP-BOT pasako da. Dena prestatuta dagoenean isolatuko da pista, soldaketa errazago egiteko eta zirkuitu laburrak saihesteko.
 
