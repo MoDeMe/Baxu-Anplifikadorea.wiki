@@ -24,9 +24,21 @@ Anplifikagailuaren zatian, bi muntai egin ditugu; bat, plakaren eraikuntza eta b
 Lehenik eta behin “Fender Bassman 5F6 (Tweed)” eskema erreferentziaz artu dugu gure plaka egiteko, bahina aldaketa batzuk egin ditugu.
 Lehenengo aldaketa sarrera batekin egitea izan da, horretarako Bright kanal kendu dugu eta horrekin hortikan 12AY7 balbuletara joaten diren konexioak, eta bere ordez 180k-ko erresistentzia bat jarri dugu tentsio erorketa berdina izateko, eta gainera Normal kanalean sarrera batekin jarri dugu eta switch batekin aukeratzeko inpedantzia altua edo baxua.
 
+<p align="center">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/basman.PNG">
+</p>
+
 Beste aldaketa bat, bozgorailuen konexioa izan da, eredutzat hartu dugun eskeman seriean konektatuta daude eta irteera 4 Ω-koa izan behar da. Guk ditugun 4 bozgoragailuak 4 Ω-ekoak direnez, 2 bozgoragailu seriean jarriko ditugu, eta beste biak baita ere, baina paraleloki beste bozgoragailuekin (4+4=8Ω, 8/2=4Ω).
 
-Hurrengo pausua Proteus programan ISIS eskema egin behar da, lehengo 3 plaketan egitea erabaki genuen, baina denborarekin plaka batean egin genuen konprobaketak egiteko orduan matxurak errezago aurkitzeko, kontuz potentziometroak, led-a, sarrera, irteeraa, elikatzea eta etengailu guztiak txasiseko kanpoaldean daudela, beraz plakan pinak jarri behar dira eta behar duten kableekin txasisera konektatu behar dira.
+<p align="center">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/eskema%20aldatuta.jpg">
+</p>
+
+Hurrengo pausua Proteus programan ISIS eskema egin behar da, lehengo 3 plaketan egitea erabaki genuen, baina denborarekin plaka batean egin genuen konprobaketak egiteko orduan matxurak errezago aurkitzeko, kontuz potentziometroak, led-a, sarrera, irteeraa, elikatzea eta etengailu guztiak txasiseko kanpoaldean daudela, beraz plakan pinak jarri behar dira eta behar duten kableekin txasisera konektatu behar dira, beraz ARES zirkuituan konektoreak jarri behar dira elementu hoien ordez.
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/pcbanpli.PNG">
+</p>
 
 Behin plaka osoa egitean, eskemarekin konprobatu behar da elementu eta pistak ondo dauden, ondoren “Gerber” artxiboak (bottom cooper, top silk, drill top-bot eta Mechanical 1)  gorde behar dira eta Circuit Cam programan denak jarri behar dira LMD artxibo batean.
 
