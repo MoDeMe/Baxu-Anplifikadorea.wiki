@@ -138,7 +138,7 @@ Balbulen, zirkuituaren eta trasformadorearen xafla jarri baino lehen horrela ger
 
 Eman beharreko lehen urratsa proteusen eskema egitea da. Eskema ElectroSmash-etik atarata dago. Lau zatitan dago banatuta eskema: sarreratik baxuaren seinalea sartzen da; irteeratik baxuaren seinalea ateratzen da, baina efekturen batekin ala efekturik gabe atera daiteke; elikatze iturria MAX1044 erabiltzen duena eta erabiltzaileen interfazea.
 
-(FOTO)
+![Irudia13](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Proteus%20pedal.JPG)
 
 Hurrengo urratsa, behin proteusa eginda daukazula, PCB-arekin hasiko zara. Arduino Due-aren PCB-a deskargatu dezakezu internetetik, eta arduinora konektatzen diren konektoreak erabili. Switch batzuentzat eta jackentzat aztarnak sortu behar dira bere neurriekin, kalibrea erabiliz. Neurriak hazbetetan hartuko dira. PCB-a errazago egiteko egindako pedal bat hartu eta konponenteak PCB-an bere tokian joan ipintzen. 
 
