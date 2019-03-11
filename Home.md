@@ -1,5 +1,14 @@
+<p align="center">
+ <img width="200" height="200" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/modeme.PNG">
+</p>
+
 
 # Baxu Anplifikadorea
+
+<p align="center">
+  <img width="300" height="350" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Sin%20t%C3%ADtulo.png">
+ <img width="300" height="200" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/pedal.PNG">
+</p>
 
 # 1. SARRERA
 
@@ -25,28 +34,32 @@ Lehenik eta behin “Fender Bassman 5F6 (Tweed)” eskema erreferentziaz artu du
 Lehenengo aldaketa sarrera batekin egitea izan da, horretarako Bright kanal kendu dugu eta horrekin hortikan 12AY7 balbuletara joaten diren konexioak, eta bere ordez 180k-ko erresistentzia bat jarri dugu tentsio erorketa berdina izateko, eta gainera Normal kanalean sarrera batekin jarri dugu eta switch batekin aukeratzeko inpedantzia altua edo baxua.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/basman.PNG">
+  <img width="600" height="400" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/basman.PNG">
 </p>
 
 Beste aldaketa bat, bozgorailuen konexioa izan da, eredutzat hartu dugun eskeman seriean konektatuta daude eta irteera 4 Ω-koa izan behar da. Guk ditugun 4 bozgoragailuak 4 Ω-ekoak direnez, 2 bozgoragailu seriean jarriko ditugu, eta beste biak baita ere, baina paraleloki beste bozgoragailuekin (4+4=8Ω, 8/2=4Ω).
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/eskema%20aldatuta.jpg">
+  <img width="600" height="400" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/eskema%20aldatuta.jpg">
 </p>
 
 Hurrengo pausua Proteus programan ISIS eskema egin behar da, lehengo 3 plaketan egitea erabaki genuen, baina denborarekin plaka batean egin genuen konprobaketak egiteko orduan matxurak errezago aurkitzeko, kontuz potentziometroak, led-a, sarrera, irteeraa, elikatzea eta etengailu guztiak txasiseko kanpoaldean daudela, beraz plakan pinak jarri behar dira eta behar duten kableekin txasisera konektatu behar dira, beraz ARES zirkuituan konektoreak jarri behar dira elementu hoien ordez.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/pcbanpli.PNG">
+  <img width="600" height="400" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/pcbanpli.PNG">
 </p>
 
 Behin plaka osoa egitean, eskemarekin konprobatu behar da elementu eta pistak ondo dauden, ondoren “Gerber” artxiboak (bottom cooper, top silk, drill top-bot eta Mechanical 1)  gorde behar dira eta Circuit Cam programan denak jarri behar dira LMD artxibo batean.
 
-Plakaren neurriak jakitean txasisa aluminiozko xafla batekin antolatzen hasiko gara, azalpena 3.1.2 puntuan dago
+Plakaren neurriak jakitean txasisa aluminiozko xafla batekin antolatzen hasiko gara, _azalpena 3.1.2 puntuan dago_.
 
 Ondoren LMD artxibo hori LPKF makinan sartu behar da “Board Master” programa bitartez eta inprimatu.
 
 Inprimitu ondoren elementu guztiak (kondentsagailuak, erresistentziak eta pinak) soldatu behar dira eta konprobatu eskemarekin elementu guztiak behar duten elementu desberdinekin ondo konektatuta daudela.
+
+<p align="center">
+  <img width="600" height="400" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/plaka.jpg">
+</p>
 
 Zihurtatzean plaka ondo konektatuta dagoela, pinetako kable guztiak egin behar dira, horretarako lehengo transformadorean behar ditugun kableei “espadin hembra” konektoreak soldatu behar dira plakara konektatzeko, eta es ditugunak erabiliko funda termorretraktila jarri behar dira kontaktua ez egiteko.
 
@@ -54,7 +67,15 @@ Hurrengo kableak balbuletara joaten direnak izango dira errezenak direlako egite
 
 Balbula guztiak ondo soldatuta egotean, etengailu guztiak, led-a eta elikatzeko konektorea konektatuko ditugu balbuletan egin dugun pasuuak jarraituz alde batean “espadin hembra” eta bestean etengailuan, led-ean edo elikatzeko konektorean soldatzen.
 
+<p align="center">
+  <img width="200" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/kable.png">
+</p>
+
 Ondoren potentziometroak soldatu behar dira audiko kable berezi batzuekin, non 2 kable (urdina eta txuria) eta malla (masa) batez estalita daude mangera batean, guk txuria potentziometroko lehengo pinera konektatu dugu, urdina bigarrenara eta masa hirugarren pinera.
+
+<p align="center">
+  <img width="200" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/kable%20pot.png">
+</p>
 
 Azken aurreneko pausua sarrera konektatzea izango da, horretarako puente bat egin behar da 4. eta 3. pinen artean eta beste bat 2. eta masa artean, orduan beste audiorako kable berezi batekin konektatu behar da non bakarrik kable bat dago mallaz estalita, eta malla masarako erabili eta kablea seinalerako.
 
@@ -65,7 +86,7 @@ Azkeneko pausua irteera konektatzea da, baina paralelo erresistentzia bat 4Ω-k
  Lehenik eta behin egurraren eraikuntza egin dugu, baina hori egiteko funtsezkoa da krokis edo eskema antzeko bat egitea ondo egongo legoke beti, eta hori egin dugu guk, dena zentimetro zehatzetan.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/irudia1.jpg">
+  <img width="460" height="600" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/irudia1.jpg">
 </p>
 
  Goikoa, hau da, angeluzuzen itxurakoa, egurren neurriak eta nola joango litzateke suposatu genuen. Baina hau egiteko kontuan izan genuen egurraren zabalera 1,8cm-koa dela , orduan behin datu horiek jakinda, krokisa egiten hasi ginen.
@@ -130,7 +151,7 @@ Behin dena jarrita eta montatuta, horrela geratu da aurreko partea.
 Izenak ere jarri ditugu “Dimo” tresnarekin, horrela ordenatuagoa geratzen da. 
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia10.jpg">
+  <img width="1000" height="200" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia10.jpg">
 </p>
 
 
@@ -313,15 +334,24 @@ Hurrengo balbula 12AX7 ispiluan (balbula 3) dagoen balbula izango da, orduan sta
 
 Balbuletako azkeneko koprobazioa balbulak 4 eta 6 izango dira,lehengo kontinuidadea dagoela konprobatu behar da balbulako 3. pin bakoitza irteerako transformadoreakin (B4P3-A1urdinarekin eta B5P3-A2marroiarekin), hauek batera konprobatuko ditugu ispiluan daudelako eta leku berdinetatik konprobatu behar direlako, jarraitzeko polimetroa Standby puntutik balbula 4 eta 5-eko pin 4-eatan jarri behar dira eta 470Ω eman behar dute, ondoren polimetroa lekuz aldatu behar da eta diodoaren anodo pinean eta beste polimetroko punta balbula 4 eta 5-eko 5. pinetan eta 235KΩ eman behar dute, eta azkenik konprobatu behar da balbula bakoitzako 8. pina masarekin kontinuidadea ematen dutenik. 
 
+<p align="center">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/prueba1.jpg">
+</p>
+
 ## 5.1.2 Zirkuituaren konprobaketa piztuta
 
-### KONTUZ, 325-450V-ko tentsio zuzena dago zirkuituan zehar, beraz kontu handiz konprobatu behar da.
+**KONTUZ, 325-450V-ko tentsio zuzena dago zirkuituan zehar, beraz kontu handiz konprobatu behar da.**
 
 Lehenik eta behin bakarrik balbula 1, 2, 3 eta 6 jarri behar dira, eta piztu standby etengailua sakatu gabe, eta ikusi heaterrak eta led-a pizten diten, behin hori ondo egitean polimetroko punta bat masa jarri behar da eta bestea balbulako 8. piean tentsioa konprobatzeko eta 440V inguru eman digu
 
 Ondoren balbulak berotzean, Standby sakatu behar anplifikadore etapak elikatzeko, eta polimetroarekin neurtu balbuletako tentsio altuko pinak (1. balbulan 1. pina,2. balbulan 1, 7 eta 6. pinak eta 3. balbulan 1 eta 6 pinak).
 
 Behin konprobatzea zirkuitu osoa ondo elikatuta dagoen,uhin sortzailearekin sarreratik seinalea sartu behar da eta seinalea egiten duen bidea zirkuituan konprobatu behar da testerrarekin eta manuala konprobatuz, Preamp (balbula 1), Volyage amp 1 (balbula 2) eta Voltage amp 2 (balbula 3).
+
+<p align="center">
+  <img width="200" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/PRUEBA2.PNG">
+  <img width="200" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/PRUEBA3.PNG">
+</p>
 
 ## 5.2 PedalShield
 
@@ -349,9 +379,18 @@ Eta azkenik eta txikiena, egurrak montatzerako orduan zenbait egur gaizki koloka
 
 Anplifikagailua bukatzean balio batzuk oso arraro ematen zuten, eta soinua ez zuen asko anplifikatzen, beraz konprobazio asko eginez konturatu ginen artu genuen eskema gaiizki zegoela eta 2 erresistentzia inportanteak zirenak falta zirela.
 
+<p align="center">
+  <img width="300" height="400" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/PCBn%20aldaketak.jpg">
+</p>
+
 ## 6.1.3 Zirkuituarekin lanean
 
 Behin plaka guztia egina zegoela, neurketak egiten hasi ginen eta zirudien ondo zegoela, baina konektatzerakoan eta piztekoan, ondo zegoela zirudien, baina balbulak berotzen utzi genuen, eta bost minutu pasa zirenean bat batean leherketa bat egon zen, eta ez genekien zer lehertu zen, eta deskonektatu genuen dena, eta ikusi genuen 8 μFkondentsadorea izan zela, eta izan zela soldatzeko orduan alderantziz soldatu egin genuela, eta orduan beste bi kondentsadore eskatu genituen ez genekielako aldamenekoa lehertu egin zen edo ez, eta 3 egun itsaron behar izan genuen  materiala iritsi harte, eta berriz soldatu.
+
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/kondentsagailua.jpg">
+</p>
 
 Beste  aldetik, kondentsadorea aldatu eta gero, neurketekin jarraitu genuen, eta hurrengoan, berriz piztu genuen eta orain fusible bat leheru zen, fusible hau 0,2 Amperiokoa zen, baina hau zokalo batean zegoen eta orduan beste batengatik aldatzea zen bakarrik.
 
@@ -366,15 +405,19 @@ Azkenik switch-a matxuratuta zegoen eta ez zuen bere lana ondo egiten, switch-a 
 
 Amplifikagailu honek aurrekontu handiegia dauka eta material asko sartzen da, horregatik oso garrantsitzua da aurrekontu bat egitea material bakoitza zenbateko balio daukan jakiteko.
 
-
-
+<p align="center">
+  <img width="460" height="800" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/AURREKONTUA1.PNG">
+</p>
+<p align="center">
+  <img width="460" height="600" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/AURREKONTUA2.PNG">
+</p>
 
 
 Gero, egurrak Maderas Portu eskatu genituen eta faktura 53, 60€ koa izan da.
 
 PedalShield-aren prezioa 52.24€-koa da (https://shop.electrosmash.com/product/pedalshield-due-kit/ ). Webgune honetan erostean, konponenteak gain, PCB plaka eta txasisa ere ekartzen du.
 
-Aurrekontu guztia egin eta gero, guk ateratzen dugun prezio estimatua 1.143,64€ koa izango litzateke(50€ ko mano de obra).
+Aurrekontu guztia egin eta gero, guk ateratzen dugun prezio estimatua 1.093,64€ koa izango litzateke.
 
 # 8. ONDORIOAK/KONKLUSIOAK
 
