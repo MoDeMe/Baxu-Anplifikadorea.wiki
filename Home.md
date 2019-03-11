@@ -88,7 +88,7 @@ Kontuan izan genuen baita ere 6 balbulak eta transformadoreak, lehenengo hasi gi
 
 Gero goiko partea bukatu dugu, xafla dihoan lekua, baita ere neurriekin, eta gero marko bat jarri diogu metakrilatoz osatuta, honen funtzioa da balbulak ikustea baina inork ez ikutzea.
 
-FOTO
+![Irudia2](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia2.jpg)
 
 FOTO
 
