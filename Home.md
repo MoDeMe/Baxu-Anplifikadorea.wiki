@@ -132,7 +132,7 @@ Gero baita ere, goiko aldean balbulentzat dena jarri eta gero horrela geratu zai
 
 Balbulen, zirkuituaren eta trasformadorearen xafla jarri baino lehen horrela geratu da.
 
-(FOTO)
+![Irudia12](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia12.jpg)
 
 ## 3.1 PedalShield
 
