@@ -107,7 +107,7 @@ Azkenean lixatzen eta mozten egon eta gero eta denbora guztian neurtzen egon eta
 
 Behin hau bukatuta marko bat sortu dugu, lau egur zatirekin gero bozgorailuak estaltzeko eta horrela dotoreago geratzeko, eta gero Tolex jarri diogu, amplifikagailuentzat tela bat da. Eta grapekin jarri dugu.
 
-(FOTO)
+![Irudia7](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia7.jpg)
 
 Lehenengo orrialdea atzeko partetik xaflaren neurriak ditu, eta hau egin dugu transformadoreen eta balbulen neurketak begiratuz.
 
