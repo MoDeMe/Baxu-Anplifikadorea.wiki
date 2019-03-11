@@ -99,7 +99,7 @@ zutela ikusi behar genuen, gero gaizki ez jartzeko, eta orrian bezala, egurrei z
 
 Behin hau eginda, bozgorailuak dihoazten xafla hartu genuen, eta lehenengo guk egingo genituen lau zuloak, baina Don Boscoko irakasle bat, Demetrio izenekoa esan zigun berak zeukala materiala egiteko eta egin zigun, baina bozgorailuak sartzerakoan ez ziren sartzen, eta kalatzeko serrarekin handiagoak egin genituen zuloak eta gero lixatu genituen.
 
-(FOTO)
+![Irudia5](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia5.jpg)
 
 Azkenean lixatzen eta mozten egon eta gero eta denbora guztian neurtzen egon eta gero handiegia ez egiteko, hau izan zen emaitza.
 
