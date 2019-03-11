@@ -100,7 +100,7 @@ Gero goiko partea bukatu dugu, xafla dihoan lekua, baita ere neurriekin, eta ger
 </p>
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia3.jpg">
+  <img width="400" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia3.jpg">
 </p>
 
 Beheko aldean, bozgorailuen kutxa egin dugu, egin baino lehen aldeak bat egiten
