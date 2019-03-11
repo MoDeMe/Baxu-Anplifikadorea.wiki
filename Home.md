@@ -151,7 +151,7 @@ Behin dena jarrita eta montatuta, horrela geratu da aurreko partea.
 Izenak ere jarri ditugu “Dimo” tresnarekin, horrela ordenatuagoa geratzen da. 
 
 <p align="center">
-  <img width="1000" height="200" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia10.jpg">
+  <img width="1000" height="175" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia10.jpg">
 </p>
 
 
@@ -195,9 +195,12 @@ Bukatzeko PCB-a arduinora konektatuko duzu eta erabiltzeko prest egongo da.
 </p>
 
 
-# 4. FUNTZINAMENDU MEMORIA
+# 4. FUNTZIONAMENDU MEMORIA
 
 ## 4.1 Anplifikagailua
+
+Zirkuitu hau 6 balbulaz osatuta dago, rektifikadore bat (GZ34), 2 potentzia etapakoak (6L6GC) eta 1 preanplifikadore etapan (12AY7) eta 2 anplifikadore etapan (12AX7), hasteko elikatze iturrian transoformadorea T-8089-a da eta honen funtzionamendua zirkuitua behar duen tentsio desberdinak ematea da, 325V, 52V, 6V eta 5V,ondoren preanplifikadore etapan Normal sarreratikan iristen zaion seinaleko tentsioa anplifikatzen du, ondoren lehengo balbulako anplifikadoreko etapara irirsten da eta honen funtzionamendua tentsioa anplifikatzea da horretarako darlington moduan dago, eta anplifikadoreko etaparekin bukatzeko hirugarren balbula ispilu moduan dago eta berrelikadura negatiboko seinalea baita ere iristen zaio, balbula honi iristen zaion seinalea regulatu daiteke haurreko potentziometroekin soinu grabeak edo agudoak konfiguratzen, ondoren potentziako etapan dauden bi balbula horiek ispiluan daude eta intentsitatea anplifikatzeko balio dute, beraz, seinale hau anplifikadore etaparekin juntatzen da eta potentzia haunditzen da, eta azkenik irteerako transformadoretik ateratzen da 4Ω inpedantzia.
+
 
 ## 4.2 PedalShield
 
