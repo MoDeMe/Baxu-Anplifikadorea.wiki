@@ -103,7 +103,7 @@ Behin hau eginda, bozgorailuak dihoazten xafla hartu genuen, eta lehenengo guk e
 
 Azkenean lixatzen eta mozten egon eta gero eta denbora guztian neurtzen egon eta gero handiegia ez egiteko, hau izan zen emaitza.
 
-(FOTO)
+![Irudia6](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia6.jpg)
 
 Behin hau bukatuta marko bat sortu dugu, lau egur zatirekin gero bozgorailuak estaltzeko eta horrela dotoreago geratzeko, eta gero Tolex jarri diogu, amplifikagailuentzat tela bat da. Eta grapekin jarri dugu.
 
