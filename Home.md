@@ -90,7 +90,7 @@ Gero goiko partea bukatu dugu, xafla dihoan lekua, baita ere neurriekin, eta ger
 
 ![Irudia2](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia2.jpg)
 
-FOTO
+![Irudia3](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia3.jpg)
 
 Beheko aldean, bozgorailuen kutxa egin dugu, egin baino lehen aldeak bat egiten
 zutela ikusi behar genuen, gero gaizki ez jartzeko, eta orrian bezala, egurrei zenbakiak jarri dizkiogu, gero xaflak orria ikusita errazago aurkitzeko eta jartzeko, baina egurra jarri baino lehen zulo batzuk egin behar genituen, zehazki 4, laukizuzen formakoak, aldameneko egurrei, bi eskulekuak jartzeko.
