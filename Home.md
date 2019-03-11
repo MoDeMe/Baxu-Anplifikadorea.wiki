@@ -107,7 +107,7 @@ Beheko aldean, bozgorailuen kutxa egin dugu, egin baino lehen aldeak bat egiten
 zutela ikusi behar genuen, gero gaizki ez jartzeko, eta orrian bezala, egurrei zenbakiak jarri dizkiogu, gero xaflak orria ikusita errazago aurkitzeko eta jartzeko, baina egurra jarri baino lehen zulo batzuk egin behar genituen, zehazki 4, laukizuzen formakoak, aldameneko egurrei, bi eskulekuak jartzeko.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.jpg">
+  <img width="350" height="400" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia4.PNG">
 </p>
 
 Behin hau eginda, bozgorailuak dihoazten xafla hartu genuen, eta lehenengo guk egingo genituen lau zuloak, baina Don Boscoko irakasle bat, Demetrio izenekoa esan zigun berak zeukala materiala egiteko eta egin zigun, baina bozgorailuak sartzerakoan ez ziren sartzen, eta kalatzeko serrarekin handiagoak egin genituen zuloak eta gero lixatu genituen.
@@ -366,7 +366,13 @@ Azkenik baxutik datorren seinalea sarrerako jack-era eramango dugu eta irteerati
 
 ## 6.1 Anplifikagailuan
 
-## 6.1.1 Egurra eta xaflekin lanean
+Plaka handia zenez, LPKF makina arazoak zituen segurtasunarekin egiteko , orduan momentu batean topeko-sentsorea erori zen eta zulatzerakoan jaisten hasi zen eta ez zen gelditzen, beraz plaka bat pustaku zuen.
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/fallo1.jpg">
+</p>
+
+## 6.1.1 Egurra eta xaflarekin
 
 Egurran zenbait matxura txiki izan ditugu proiektuan zehar, eta hauek izan dira.
 
@@ -378,7 +384,7 @@ Baita ere xaflan zulo gehiegi egin geniten materiala gaizki ipintzeagatik eta or
 
 Eta azkenik eta txikiena, egurrak montatzerako orduan zenbait egur gaizki kolokatu genituen,baina hau bakarrik torlojuak kentzea da, eta egurrak bere lekuan jarri eta berri torlojuak jartzea.
 
-## 6.1.2 Interneteko eskemarekin
+## 6.1.2 Interneteko eskeman
 
 Anplifikagailua bukatzean balio batzuk oso arraro ematen zuten, eta soinua ez zuen asko anplifikatzen, beraz konprobazio asko eginez konturatu ginen artu genuen eskema gaiizki zegoela eta 2 erresistentzia inportanteak zirenak falta zirela.
 
@@ -386,7 +392,7 @@ Anplifikagailua bukatzean balio batzuk oso arraro ematen zuten, eta soinua ez zu
   <img width="300" height="400" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/PCBn%20aldaketak.jpg">
 </p>
 
-## 6.1.3 Zirkuituarekin lanean
+## 6.1.3 Zirkuituan
 
 Behin plaka guztia egina zegoela, neurketak egiten hasi ginen eta zirudien ondo zegoela, baina konektatzerakoan eta piztekoan, ondo zegoela zirudien, baina balbulak berotzen utzi genuen, eta bost minutu pasa zirenean bat batean leherketa bat egon zen, eta ez genekien zer lehertu zen, eta deskonektatu genuen dena, eta ikusi genuen 8 μFkondentsadorea izan zela, eta izan zela soldatzeko orduan alderantziz soldatu egin genuela, eta orduan beste bi kondentsadore eskatu genituen ez genekielako aldamenekoa lehertu egin zen edo ez, eta 3 egun itsaron behar izan genuen  materiala iritsi harte, eta berriz soldatu.
 
@@ -397,7 +403,7 @@ Behin plaka guztia egina zegoela, neurketak egiten hasi ginen eta zirudien ondo 
 
 Beste  aldetik, kondentsadorea aldatu eta gero, neurketekin jarraitu genuen, eta hurrengoan, berriz piztu genuen eta orain fusible bat leheru zen, fusible hau 0,2 Amperiokoa zen, baina hau zokalo batean zegoen eta orduan beste batengatik aldatzea zen bakarrik.
 
-## 6.2 PedalShieldekin lanean
+## 6.2 PedalShield
 
 Lehen matxura LPKF-a pista bat gaizki egin duela izan da, hau da, pista bat egiterako orduan ez zuen nahikoa isolatu eta pista masarekin kontaktuan zegoen.
 Bigarren matxura erresistentzia bateko pin bat soldatu gabe uztea izan da.
