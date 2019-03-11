@@ -128,7 +128,7 @@ Izenak ere jarri ditugu “Dimo” tresnarekin, horrela ordenatuagoa geratzen da
 
 Gero baita ere, goiko aldean balbulentzat dena jarri eta gero horrela geratu zaigu. Balbulak kaputxoiak eraman behar dute bai edo bai, kaputxoi hori konexioak dituelako beheko aldetikan. Eta txikientzako goiko aldetikan beste kaputxoi bat jarriko diogu transformadoretikan guztiz babestuta egoteko.
 
-(FOTO)
+![Irudia11](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia11.jpg)
 
 Balbulen, zirkuituaren eta trasformadorearen xafla jarri baino lehen horrela geratu da.
 
