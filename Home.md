@@ -260,7 +260,8 @@ https://www.tubeampdoctor.com/
 Fender Bassman 5F6 (Tweed) PDF-a erabili dugu erreferentziaz anplifikagailua muntatzeko.
 https://robrobinette.com/images/Guitar/Bassman/Fender_Bassman_5F6-A_Circuit_Kuehnel.pdf
 
-
+PedalShield-a egiteko erabili dugun webgunea ElectroSmash izan da, zirkuitua eta arduino programak lortzeko.
+https://www.electrosmash.com/es/pedalshield
 
 
 
