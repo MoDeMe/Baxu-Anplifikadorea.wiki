@@ -115,7 +115,7 @@ Lehenengo orrialdea atzeko partetik xaflaren neurriak ditu, eta hau egin dugu tr
 
 Behin hau eginda, kontuan izan behar genuen xaflaren beheko partean plaka konponenteekin, kableak eta transformadore handiaren zati bat beheko aldetik badihoala, eta neurtzen hasi ginen eta erabaki genuen 5 cm-ko altuera jartzea, eta horrela geratu zaigu.
 
-(FOTO)
+![Irudia9](https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia9.jpg)
 
 Baina xafla tolestu baino lehen zuloak egin genituen, eta zuloak egiteko arkatz batekin markatu genituen, eta gero broka batekin zuloak egin begiratuz  ea zebateko zabalera zeukaten, hau oso garrantzitsua da, guri bi alditan broka atera zaigu biraka zegoenean  eta hau izan da zabalera oso handia zeukalako eta mahai taladroak zeukan heltzeko pintzak ez zuen jasaten zabalera handiegia eta orduan txikiago bat hartu izan behar genuen eta borobilak egiten hasi ginen guk nahi genuen diametroa emateko.
 
