@@ -197,12 +197,16 @@ Bukatzeko PCB-a arduinora konektatuko duzu eta erabiltzeko prest egongo da.
 
 # 4. FUNTZIONAMENDU MEMORIA
 
-## 4.1 Anplifikagailua
+## 4.1 Balbulak
+
+Honekin hazteko, jakin behar dugu balbulak 100ºC baino gehiorekin lan egiten dute, horretarako heaterrak daude. Balbulak diodo batzuk bezala funtzionatzen dute, eta mota desberdinak daude, diodoak (bi konponente), triodo, tetrodo eta pentodoak (5 konponente). Beraz, anodoa eta katodoa balbulako elementu baseak dira,  katodoa heaterreko filamentoa inguratzen dute, orduan hauek berotzean elektroiak katodotik despegatzen dira eta anodora joaten dira, korronte elektriko bat sortuz. Balbulekin kontu handiarekin ibili behar da, heaterreko filamentoa puskatzen bada balbula ez da berotuko eta horrekin ezta ere funtzionatuko baita ere balbulako, baita ere balbuletako lan tentsioa oso altua da (300V-600V) katodotik desprenditzen diren elektroiak hobeto fluitzeko anodora.
+
+## 4.2 Anplifikagailua
 
 Zirkuitu hau 6 balbulaz osatuta dago, rektifikadore bat (GZ34), 2 potentzia etapakoak (6L6GC) eta 1 preanplifikadore etapan (12AY7) eta 2 anplifikadore etapan (12AX7), hasteko elikatze iturrian transoformadorea T-8089-a da eta honen funtzionamendua zirkuitua behar duen tentsio desberdinak ematea da, 325V, 52V, 6V eta 5V,ondoren preanplifikadore etapan Normal sarreratikan iristen zaion seinaleko tentsioa anplifikatzen du, ondoren lehengo balbulako anplifikadoreko etapara irirsten da eta honen funtzionamendua tentsioa anplifikatzea da horretarako darlington moduan dago, eta anplifikadoreko etaparekin bukatzeko hirugarren balbula ispilu moduan dago eta berrelikadura negatiboko seinalea baita ere iristen zaio, balbula honi iristen zaion seinalea regulatu daiteke haurreko potentziometroekin soinu grabeak edo agudoak konfiguratzen, ondoren potentziako etapan dauden bi balbula horiek ispiluan daude eta intentsitatea anplifikatzeko balio dute, beraz, seinale hau anplifikadore etaparekin juntatzen da eta potentzia haunditzen da, eta azkenik irteerako transformadoretik ateratzen da 4Ω inpedantzia.
 
 
-## 4.2 PedalShield
+## 4.3 PedalShield
 
 Pedal honi baxutik ateratzen den seinalea sarrerarako erabiltzen den jackean sartzen da. Seinale hori bi modutan atera daiteke PedalShield-atik, efekturen batekin ala sartu den moduan bezala. Bi modu horiek switch baten bidez aukeratzen dugu. Switch-a sakatzean zirkuitua itxiko da eta seinalea zirkuitu osoa zeharkatuko du, guk arduinoari programatu diogun efektua ipiniz; aldiz, switch-a sakatuta ez badago zubi bat dago sarrerako seinalea zuzenean irteerako jackera eramaten duena efekturik gabe ipiniz.<br/>
 Arduino programa: 
