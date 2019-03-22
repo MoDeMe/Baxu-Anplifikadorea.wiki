@@ -40,7 +40,7 @@ Lehenengo aldaketa sarrera batekin egitea izan da, horretarako Bright kanal kend
 Beste aldaketa bat, bozgorailuen konexioa izan da, eredutzat hartu dugun eskeman seriean konektatuta daude eta irteera 4 Ω-koa izan behar da. Guk ditugun 4 bozgoragailuak 4 Ω-ekoak direnez, 2 bozgoragailu seriean jarriko ditugu, eta beste biak baita ere, baina paraleloki beste bozgoragailuekin (4+4=8Ω, 8/2=4Ω).
 
 <p align="center">
-  <img width="600" height="400" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/eskema%20aldatuta.jpg">
+  <img width="600" height="400" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/esquema%20aldatua.PNG">
 </p>
 
 Hurrengo pausua Proteus programan ISIS eskema egin behar da, lehengo 3 plaketan egitea erabaki genuen, baina denborarekin plaka batean egin genuen konprobaketak egiteko orduan matxurak errezago aurkitzeko, kontuz potentziometroak, led-a, sarrera, irteeraa, elikatzea eta etengailu guztiak txasiseko kanpoaldean daudela, beraz plakan pinak jarri behar dira eta behar duten kableekin txasisera konektatu behar dira, beraz ARES zirkuituan konektoreak jarri behar dira elementu hoien ordez.
@@ -113,14 +113,14 @@ zutela ikusi behar genuen, gero gaizki ez jartzeko, eta orrian bezala, egurrei z
 Behin hau eginda, bozgorailuak dihoazten xafla hartu genuen, eta lehenengo guk egingo genituen lau zuloak, baina Don Boscoko irakasle bat, Demetrio izenekoa esan zigun berak zeukala materiala egiteko eta egin zigun, baina bozgorailuak sartzerakoan ez ziren sartzen, eta kalatzeko serrarekin handiagoak egin genituen zuloak eta gero lixatu genituen.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia5.jpg">
+  <img width="300" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia5.jpg">
 </p>
 
 
 Azkenean lixatzen eta mozten egon eta gero eta denbora guztian neurtzen egon eta gero handiegia ez egiteko, hau izan zen emaitza.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia6.jpg">
+  <img width="300" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia6.jpg">
 </p>
 
 
@@ -174,7 +174,7 @@ Balbulen, zirkuituaren eta trasformadorearen xafla jarri baino lehen horrela ger
 Eman beharreko lehen urratsa proteusen eskema egitea da. Eskema ElectroSmash-etik atarata dago. Lau zatitan dago banatuta eskema: sarreratik baxuaren seinalea sartzen da; irteeratik baxuaren seinalea ateratzen da, baina efekturen batekin ala efekturik gabe atera daiteke; elikatze iturria MAX1044 erabiltzen duena eta erabiltzaileen interfazea.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Proteus.JPG">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Proteus%20pedal.JPG">
 </p>
 
 
