@@ -86,7 +86,7 @@ Azkeneko pausua irteera konektatzea da, baina paralelo erresistentzia bat 4Ω-k
  Lehenik eta behin egurraren eraikuntza egin dugu, baina hori egiteko funtsezkoa da krokis edo eskema antzeko bat egitea ondo egongo legoke beti, eta hori egin dugu guk, dena zentimetro zehatzetan.
 
 <p align="center">
-  <img width="460" height="600" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/irudia1.jpg">
+  <img width="460" height="600" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/IMG_20190322_114252.jpg">
 </p>
 
  Goikoa, hau da, angeluzuzen itxurakoa, egurren neurriak eta nola joango litzateke suposatu genuen. Baina hau egiteko kontuan izan genuen egurraren zabalera 1,8cm-koa dela , orduan behin datu horiek jakinda, krokisa egiten hasi ginen.
