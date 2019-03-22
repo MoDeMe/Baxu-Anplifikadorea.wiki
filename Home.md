@@ -174,7 +174,7 @@ Balbulen, zirkuituaren eta trasformadorearen xafla jarri baino lehen horrela ger
 Eman beharreko lehen urratsa proteusen eskema egitea da. Eskema ElectroSmash-etik atarata dago. Lau zatitan dago banatuta eskema: sarreratik baxuaren seinalea sartzen da; irteeratik baxuaren seinalea ateratzen da, baina efekturen batekin ala efekturik gabe atera daiteke; elikatze iturria MAX1044 erabiltzen duena eta erabiltzaileen interfazea.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Proteus%20pedal.JPG">
+  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Proteus.JPG">
 </p>
 
 
