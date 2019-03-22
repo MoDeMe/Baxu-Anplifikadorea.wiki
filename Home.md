@@ -133,7 +133,15 @@ Behin hau bukatuta marko bat sortu dugu, lau egur zatirekin gero bozgorailuak es
 Lehenengo orrialdea atzeko partetik xaflaren neurriak ditu, eta hau egin dugu transformadoreen eta balbulen neurketak begiratuz.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/Irudia8.jpg">
+  <img width="460" height="500" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/IMG_20190322_114307.jpg">
+</p>
+
+<p align="center">
+  <img width="460" height="500" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/IMG_20190322_114321.jpg">
+</p>
+
+<p align="center">
+  <img width="460" height="500" src="https://github.com/MoDeMe/Baxu-Anplifikadorea/blob/master/Irudiak/IMG_20190322_114330.jpg">
 </p>
 
 Behin hau eginda, kontuan izan behar genuen xaflaren beheko partean plaka konponenteekin, kableak eta transformadore handiaren zati bat beheko aldetik badihoala, eta neurtzen hasi ginen eta erabaki genuen 5 cm-ko altuera jartzea, eta horrela geratu zaigu.
