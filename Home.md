@@ -207,7 +207,7 @@ Bukatzeko PCB-a arduinora konektatuko duzu eta erabiltzeko prest egongo da.
 
 ## 4.1 Balbulak
 
-Honekin hazteko, jakin behar dugu balbulak 100ºC baino gehiorekin lan egiten dute, horretarako heaterrak daude. Balbulak diodo batzuk bezala funtzionatzen dute, eta mota desberdinak daude, diodoak (bi konponente), triodo, tetrodo eta pentodoak (5 konponente). Beraz, anodoa eta katodoa balbulako elementu baseak dira,  katodoa heaterreko filamentoa inguratzen dute, orduan hauek berotzean elektroiak katodotik despegatzen dira eta anodora joaten dira, korronte elektriko bat sortuz. Balbulekin kontu handiarekin ibili behar da, heaterreko filamentoa puskatzen bada balbula ez da berotuko eta horrekin ezta ere funtzionatuko baita ere balbulako, baita ere balbuletako lan tentsioa oso altua da (300V-600V) katodotik desprenditzen diren elektroiak hobeto fluitzeko anodora.
+Honekin hasteko, jakin behar dugu balbulak 100ºC baino gehiorekin lan egiten dute, horretarako heaterrak daude. Balbulak diodo batzuk bezala funtzionatzen dute, eta mota desberdinak daude, diodoak (bi konponente), triodo, tetrodo eta pentodoak (5 konponente). Beraz, anodoa eta katodoa balbulako elementu baseak dira,  katodoa heaterreko filamentoa inguratzen dute, orduan hauek berotzean elektroiak katodotik despegatzen dira eta anodora joaten dira, korronte elektriko bat sortuz. Balbulekin kontu handiarekin ibili behar da, heaterreko filamentoa puskatzen bada balbula ez da berotuko eta horrekin ezta ere funtzionatuko baita ere balbulako, baita ere balbuletako lan tentsioa oso altua da (300V-600V) katodotik desprenditzen diren elektroiak hobeto fluitzeko anodora.
 
 ## 4.2 Anplifikagailua
 
